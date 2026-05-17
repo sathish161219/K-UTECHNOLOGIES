@@ -1,0 +1,6 @@
+{
+  "name": "K&U Technologies",
+  "description": "Leading provider of POS solutions and mobile sales & service in Tamil Nadu, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
